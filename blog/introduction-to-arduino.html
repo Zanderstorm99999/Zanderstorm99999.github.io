@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introduction to Arduino — Alex Zhang</title>
+<meta name="description" content="Introduction to Arduino — a post by Alex Zhang.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<div class="wrap">
+<nav class="nav up" aria-label="Main">
+<a class="brand" href="../index.html"><i></i>Alex Zhang</a>
+<span class="coords" aria-hidden="true"><span>X 0000 · Y 0000</span><b> ▌</b></span>
+<div class="links"><a class="ul" href="../index.html">Home</a><a class="ul" href="../projects/index.html">Projects</a><a class="ul" aria-current=page href="../blog/index.html">Blog</a><a class="ul" href="../about.html">About Me</a><a class="ul" href="../contact.html">Contact Me</a></div>
+</nav>
+<main>
+<header class="pagehead"><p class="eyebrow up d1"><a class="ul" href="index.html">Blog</a> / Sep 8, 2026</p><h1 class="up d2">Introduction to Arduino</h1></header>
+<section class="sec"><span class="dim" aria-hidden="true"></span>
+<div class="sec-h"><span class="hl" aria-hidden="true"></span><span>Entry</span><span class="muted">Sep 8, 2026</span></div>
+<div class="prose rc"><div class="embed video"><iframe src="https://drive.google.com/file/d/1ZoJL0pE6ir_oX9dCabv5xj8cwoDjXaxn/preview" title="Arduino Mini Slot Machine video" allowfullscreen loading="lazy"></iframe></div>
+<p>Outside of our normal circuits in class, I decided to do a bit extra for fun and dug out a 4 digit 7-bar display from an old arduino kit I found in our house. I was thinking to myself, &#8220;what is something that I can make that&#8217;s cool with this&#8221;, and I first settled on a circuit with a button that counts every press, but out of nowhere, I just had the idea to create this: the Arduino Mini Slot Machine.</p>
+<p>Some framework first, I learned about the display and how it works, and it&#8217;s really quite interesting. Each bar in each digit corresponds to a pin. With 7 bars and 4 digits, it seems that you&#8217;d need over 28 pins, which is a little too many. The way it actually works is that each digit will display the same number, so instead of 28 pins, you only need 7. The way I display different numbers is with 4 other pins, where they each individually switch each digit on or off, and if you pulse them quicker than the human eye can detect, the numbers seem solid.</p>
+<p>Combine this framework with some wiring and a bit of AI-assisted code, and you get this project. This was a really random but really fun thing to make (and play with), and I hope to create (and publish posts) on more.</p></div>
+</section>
+<div class="postnav mono"><a class="ul" href="smart-goals.html">← SMART goals</a><a class="ul" href="imts.html">IMTS →</a></div>
+</main>
+<footer class="foot">
+<span>© 2026 ALEX ZHANG · REV B</span>
+<a class="ul" href="https://alexanderzzhang.wordpress.com/">WordPress version →</a>
+</footer>
+</div>
+<script src="../js/main.js"></script>
+</body>
+</html>
